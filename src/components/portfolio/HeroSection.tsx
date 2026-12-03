@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowDown, Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/icons/SocialIcons";
 
-const profilePhoto = "/profilePhoto.jpg";
+const profilePhoto = "/profilePhoto-display.jpg";
 const HeroSection = () => {
   return (
     <section className="min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
@@ -30,7 +30,7 @@ const HeroSection = () => {
               <img
                 src={profilePhoto}
                 alt="Rubaiz Momin"
-                className="relative w-56 h-56 md:w-64 md:h-64 rounded-full object-cover border-2 border-primary/30 shadow-lg"
+                className="relative w-60 h-60 md:w-60 md:h-60 rounded-full object-cover border-2 border-primary/30 shadow-lg"
               />
             </div>
           </motion.div>
