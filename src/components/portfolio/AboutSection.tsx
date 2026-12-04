@@ -39,17 +39,10 @@ const AboutSection = () => {
           <AnimatedSection delay={0.1}>
             <div className="space-y-6 text-muted-foreground">
               <p className="text-lg leading-relaxed">
-                I’m someone who enjoys solving real problems with technology. Through co-op roles,
-                freelance work, and testing-focused development, I’ve built tools and systems that improve
-                reliability, reduce waste, and help teams ship with more confidence.
-              </p>
-              <p className="leading-relaxed">
-                My work has included modernizing CI workflows, improving accessibility and UI consistency, and
-                automating critical quality checks across enterprise applications. At Enercare, I helped set up
-                remote SQL Server infrastructure and reduced reliance on individual VMs for 8 engineers saving $19,000+, creating a
-                more scalable and efficient testing setup. At Seequent, I helped reduce annual infrastructure costs
-                by $10,000 and cut website test automation CI time by 50%. Outside of work, I built
-                a custom Shopify integration that saved more than $6,000 annually in recurring subscription costs.
+                My experience spans test automation, CI/CD, accessibility, and developer tooling. 
+                I am currently leading and building Enercare's first mobile automation. 
+                In an earlier Enercare role, I helped make testing infrastructure more scalable for 8 engineers, with potential
+                annual savings of $19,000+. At Seequent, I helped reduce infrastructure costs by $10,000 per year and cut website test automation CI time by 50%. Outside of work, I built a Shopify integrationthat saved more than $6,000 annually in subscription costs.
               </p>
             </div>
           </AnimatedSection>
