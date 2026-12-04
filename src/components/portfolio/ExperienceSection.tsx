@@ -8,6 +8,14 @@ const omersLogo = "/omers.jpg";
 const experiences = [
   {
     title: "Software Developer in Test",
+    company: "Enercare, Canada",
+    companyLogo: enercareLogo,
+    period: "November 2026 - Present",
+    description: "Building Enercare's first mobile automation.",
+    technologies: ["WebdriverIO", "Appium", "Mocha", "BrowserStack", "Azure", "TypeScript", "CI/CD"],
+  },
+  {
+    title: "Software Developer in Test",
     company: "OMERS, Canada",
     companyLogo: omersLogo,
     period: "September 2026 - November 2026",
