@@ -26,15 +26,6 @@ const Navigation = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleDownloadResume = () => {
-    const link = document.createElement("a");
-    link.href = "/rubaiz_momin_resume.pdf";
-    link.download = "rubaiz_momin_resume.pdf";
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
-
   return (
     <>
       <motion.nav
@@ -69,14 +60,15 @@ const Navigation = () => {
           {/* Desktop Actions */}
           <div className="hidden md:flex items-center gap-2">
             <ThemeToggle />
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={handleDownloadResume}
-              className="gap-2"
-            >
-              <Download className="w-4 h-4" />
-              my resume
+            <Button variant="outline" size="sm" asChild className="gap-2">
+              <a
+                href="/rubaiz_momin_resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Download className="w-4 h-4" />
+                my resume
+              </a>
             </Button>
           </div>
 
@@ -126,16 +118,16 @@ const Navigation = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: navLinks.length * 0.1 }}
               >
-                <Button
-                  variant="outline"
-                  onClick={() => {
-                    handleDownloadResume();
-                    setIsMobileMenuOpen(false);
-                  }}
-                  className="gap-2 mt-4"
-                >
-                  <Download className="w-4 h-4" />
-                  download resume
+                <Button variant="outline" asChild className="gap-2 mt-4">
+                  <a
+                    href="/rubaiz_momin_resume.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => setIsMobileMenuOpen(false)}
+                  >
+                    <Download className="w-4 h-4" />
+                    view resume
+                  </a>
                 </Button>
               </motion.div>
             </div>
