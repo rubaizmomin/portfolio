@@ -79,8 +79,9 @@ const HeroSection = () => {
               <LinkedInIcon className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
             </a>
             <a
-              href="mailto:rubaizmomin@gmail.com"
+              href="mailto:contact@rubaizmomin.com"
               className="p-3 glass-card hover:bg-primary/10 transition-all duration-300 group"
+              aria-label="Email"
             >
               <Mail className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
             </a>

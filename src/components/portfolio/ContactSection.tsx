@@ -12,8 +12,8 @@ const socialLinks = [
   {
     name: "Email",
     icon: Mail,
-    url: "mailto:rubaizmomin@gmail.com",
-    username: "rubaizmomin@gmail.com",
+    url: "mailto:contact@rubaizmomin.com",
+    username: "contact@rubaizmomin.com",
   },
   {
     name: "LinkedIn",
