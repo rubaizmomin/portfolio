@@ -51,7 +51,7 @@ const HeroSection = () => {
             transition={{ delay: 0.5, duration: 0.6 }}
             className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light"
           >
-            I enjoy solving complex problems through thoughtful, creative work and building experiences that are both practical and impactful.
+            I thrive on challenging work and exploring new domains to expand my knowledge, and I am driven to create innovative solutions with meaningful impact.
           </motion.p>
 
           <motion.div
